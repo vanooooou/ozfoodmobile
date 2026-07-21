@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="description" content="O'Z Food — Saveurs du Brésil, livrées chez vous dès 20h. Bols halal, chauds et frais. Livraison de nuit sur Orléans.">
+<meta property="og:title" content="O'Z Food — Livraison brésilienne de nuit">
+<meta property="og:description" content="Quand tout ferme, on livre. Bols brésiliens halal dès 20h. Commandez sur WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c7a3e">
+<title>O'Z Food — Saveurs du Brésil · Livraison de nuit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  background:#0c0c0a;
+  color:#fff;
+  max-width:430px;
+  margin:0 auto;
+  min-height:100vh;
+}
+:root{
+  --g:#1c7a3e;--gl:#2a9a52;--gd:#145c2e;
+  --gold:#f5b800;
+  --blk:#0c0c0a;--c1:#161612;--c2:#1e1e18;
+}
+
+/* NAV */
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 20px;
+  background:var(--c1);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  position:sticky;top:0;z-index:100;
+}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--gold);letter-spacing:.05em}
+.nav-cta{
+  background:var(--g);color:#fff;
+  font-size:12px;font-weight:700;
+  padding:9px 16px;border-radius:20px;
+  text-decoration:none;border:none;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+
+/* HERO */
+.hero{
+  padding:36px 20px 32px;
+  text-align:center;
+  background:var(--c1);
+  border-bottom:3px solid var(--g);
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(245,184,0,.12);border:1px solid rgba(245,184,0,.3);
+  border-radius:16px;padding:5px 12px;
+  font-size:11px;font-weight:700;letter-spacing:.09em;
+  color:var(--gold);text-transform:uppercase;margin-bottom:18px;
+}
+.halal-dot{
+  width:16px;height:16px;border-radius:50%;
+  background:var(--gold);color:#000;
+  font-size:9px;font-weight:700;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.hero h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:62px;color:#fff;line-height:.95;margin-bottom:12px;
+}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero-sub{
+  font-size:14px;color:rgba(255,255,255,.62);
+  line-height:1.55;margin-bottom:24px;
+  max-width:300px;margin-left:auto;margin-right:auto;
+}
+.btn-wa{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--g);color:#fff;
+  font-weight:700;font-size:15px;
+  padding:16px 24px;border-radius:30px;
+  text-decoration:none;width:100%;border:none;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.hero-pills{
+  display:flex;justify-content:center;gap:8px;margin-top:16px;flex-wrap:wrap;
+}
+.pill{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:6px 10px;
+  font-size:11px;color:rgba(255,255,255,.6);
+}
+
+/* STRIP */
+.strip{background:var(--g);padding:10px;text-align:center}
+.strip span{font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.14em;color:#fff}
+.strip em{color:var(--gold);font-style:normal}
+
+/* SECTIONS */
+.sec{padding:32px 20px;border-bottom:1px solid rgba(255,255,255,.06)}
+.sec-bg{background:var(--c1)}
+.sec-label{
+  font-size:10px;font-weight:700;letter-spacing:.12em;
+  color:var(--gl);text-transform:uppercase;margin-bottom:8px;
+}
+.sec-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:42px;color:#fff;line-height:1;margin-bottom:14px;
+}
+.sec-title em{color:var(--gold);font-style:normal}
+.sec-body{font-size:13px;line-height:1.65;color:rgba(255,255,255,.6)}
+
+/* HOW IT WORKS */
+.steps{margin-top:22px;display:flex;flex-direction:column;gap:4px}
+.step{
+  display:flex;align-items:flex-start;gap:14px;
+  background:var(--c2);border-radius:10px;padding:16px 14px;
+}
+.step-num{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--g);color:#fff;
+  font-family:'Bebas Neue',sans-serif;font-size:24px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.step-text h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:4px}
+.step-text p{font-size:12px;color:rgba(255,255,255,.55);line-height:1.45}
+
+/* MENU */
+.menu-cards{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.mc{
+  background:var(--c2);border-radius:12px;
+  border:1px solid rgba(255,255,255,.06);
+  padding:20px 18px;position:relative;
+}
+.mc.star{border-color:var(--gold)}
+.mc-crown{position:absolute;top:16px;right:16px;font-size:20px}
+.mc-tag{
+  font-size:9px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gl);margin-bottom:4px;
+}
+.mc-name{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:36px;color:#fff;line-height:1;margin-bottom:14px;
+}
+.mc-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.mc-ingredients{font-size:12px;color:rgba(255,255,255,.35);line-height:1.7}
+.mc-ingredients span{display:block}
+.mc-price{font-family:'Bebas Neue',sans-serif;font-size:44px;color:var(--gold);line-height:1}
+.mc-time{font-size:10px;color:rgba(255,255,255,.3);text-align:right;margin-top:2px}
+
+/* ORDER */
+.order-card{background:var(--c2);border-radius:12px;padding:18px;margin-top:22px}
+.order-item{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06);
+}
+.order-item:last-of-type{border-bottom:none}
+.oi-info h5{font-size:14px;font-weight:700;color:#fff;margin-bottom:2px}
+.oi-info p{font-size:11px;color:rgba(255,255,255,.3)}
+.oi-right{display:flex;align-items:center;gap:10px}
+.oi-price{
+  font-size:14px;font-weight:700;color:var(--gold);
+  min-width:36px;text-align:right;
+}
+.qty-btn{
+  width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,.08);border:none;
+  color:#fff;font-size:18px;font-weight:700;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+}
+.qty-btn:active{background:var(--g)}
+.qty-val{
+  font-size:15px;font-weight:700;color:#fff;
+  min-width:18px;text-align:center;
+}
+.order-total{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:16px;padding-top:16px;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+.ot-label{font-size:12px;color:rgba(255,255,255,.55)}
+.ot-sub{font-size:10px;color:rgba(255,255,255,.22);margin-top:2px}
+.ot-val{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:40px;color:var(--gold);line-height:1;
+}
+.btn-order{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--g);color:#fff;
+  font-weight:700;font-size:15px;
+  padding:17px;border-radius:30px;
+  border:none;cursor:pointer;width:100%;margin-top:16px;
+  -webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;
+  transition:background .15s;
+}
+.btn-order:active{background:var(--gl)}
+.btn-order:disabled{
+  background:#1e2a1e;color:rgba(255,255,255,.3);
+  cursor:default;
+}
+
+/* TRUST */
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.trust-card{
+  background:var(--c2);border-radius:10px;
+  padding:16px 14px;border-left:3px solid var(--gold);
+}
+.tc-num{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:36px;color:var(--gold);line-height:1;
+}
+.tc-label{font-size:11px;color:rgba(255,255,255,.55);margin-top:4px;line-height:1.35}
+
+/* TESTI */
+.testi-cards{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.tcard{
+  background:var(--c2);border-radius:10px;
+  padding:16px;border-top:2px solid var(--g);
+}
+.t-stars{color:var(--gold);font-size:13px;letter-spacing:3px;margin-bottom:10px}
+.t-text{font-size:13px;color:rgba(255,255,255,.65);line-height:1.6;margin-bottom:12px}
+.t-author{
+  font-size:11px;font-weight:700;
+  color:rgba(255,255,255,.3);
+  text-transform:uppercase;letter-spacing:.08em;
+}
+
+/* FAQ */
+.faq-list{margin-top:22px}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.07)}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:16px 0;cursor:pointer;
+  font-size:14px;font-weight:600;color:#fff;gap:10px;
+  -webkit-tap-highlight-color:transparent;
+}
+.faq-icon{
+  color:var(--gold);font-size:22px;font-weight:300;
+  flex-shrink:0;transition:transform .25s;
+}
+.faq-icon.open{transform:rotate(45deg)}
+.faq-a{
+  display:none;
+  font-size:13px;color:rgba(255,255,255,.55);
+  line-height:1.65;padding-bottom:16px;
+}
+.faq-a.show{display:block}
+
+/* SOCIAL */
+.social-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.soc-btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--c2);border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:15px;
+  font-size:13px;font-weight:700;color:#fff;
+  text-decoration:none;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.soc-btn svg{width:20px;height:20px;fill:currentColor;flex-shrink:0}
+.soc-btn.wa-full{
+  grid-column:1/-1;background:var(--g);border-color:var(--g);
+  padding:16px;font-size:14px;
+}
+
+/* FOOTER CTA */
+.footer-cta{padding:40px 20px 32px;text-align:center;background:var(--g)}
+.footer-cta h2{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:50px;color:#fff;line-height:1;margin-bottom:10px;
+}
+.footer-cta h2 em{color:var(--gold);font-style:normal}
+.footer-cta p{font-size:14px;color:rgba(255,255,255,.72);margin-bottom:22px}
+.btn-white{
+  display:block;text-align:center;
+  background:#fff;color:var(--g);
+  font-weight:700;font-size:15px;
+  padding:16px 24px;border-radius:30px;
+  text-decoration:none;margin-bottom:18px;
+  border:none;cursor:pointer;width:100%;
+  -webkit-tap-highlight-color:transparent;
+}
+.footer-social{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.footer-social a{
+  font-size:12px;color:rgba(255,255,255,.6);
+  text-decoration:none;font-weight:600;
+}
+.footer-sep{color:rgba(255,255,255,.25)}
+
+/* BOTTOM NAV */
+.bottom-nav{
+  display:flex;justify-content:space-around;
+  background:var(--c1);
+  border-top:1px solid rgba(255,255,255,.1);
+  padding:12px 0 max(10px, env(safe-area-inset-bottom));
+  position:sticky;bottom:0;z-index:100;
+}
+.bn-item{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  font-size:10px;color:rgba(255,255,255,.3);font-weight:600;
+  letter-spacing:.04em;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  padding:0 10px;
+}
+.bn-item.active{color:var(--gold)}
+.bn-icon{font-size:22px;line-height:1}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">O'Z FOOD</div>
+  <button class="nav-cta" onclick="scrollToId('order-sec')">Commander</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero-top">
+  <div class="hero-tag">
+    <span class="halal-dot">ح</span>
+    Halal · Brésil authentique
+  </div>
+  <h1>Quand tout ferme,<br>on <em>livre.</em></h1>
+  <p class="hero-sub">Bols brésiliens, préparés à la commande. Chauds, frais, livrés chez vous — dès 20h.</p>
+  <a href="https://wa.me/33650319665" class="btn-wa">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.857L.057 23.522a.5.5 0 0 0 .622.607l5.812-1.525A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.89 0-3.663-.523-5.176-1.432l-.369-.22-3.823 1.003 1.024-3.73-.241-.383A9.938 9.938 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    Commander — 06 50 31 96 65
+  </a>
+  <div class="hero-pills">
+    <span class="pill">🕗 Dès 20h</span>
+    <span class="pill">🔥 Toujours chaud</span>
+    <span class="pill">🛵 Livraison directe</span>
+  </div>
+</section>
+
+<div class="strip"><span>RAPIDE · <em>CHAUD</em> · SAVOUREUX</span></div>
+
+<!-- COMMENT ÇA MARCHE -->
+<section class="sec">
+  <div class="sec-label">Comment ça marche</div>
+  <div class="sec-title">Trois étapes.<br><em>C'est tout.</em></div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        <h4>Choisissez votre bol</h4>
+        <p>Picanha, Frango ou Costela — configurez votre commande dans la section ci-dessous.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">
+        <h4>Envoyez via WhatsApp</h4>
+        <p>Votre récap de commande est pré-rempli automatiquement. Un clic, c'est parti.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">
+        <h4>On arrive chez vous</h4>
+        <p>Chaud, frais, livré à votre porte. Où que vous soyez dans la zone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec" id="menu-sec">
+  <div class="sec-label">La carte</div>
+  <div class="sec-title">Trois bols.<br><em>Zéro compromis.</em></div>
+  <p class="sec-body">Riz · Haricots noirs · Farofa · Salade — dans chaque bol, sans exception.</p>
+  <div class="menu-cards">
+    <div class="mc star">
+      <span class="mc-crown">👑</span>
+      <div class="mc-tag">Le signature</div>
+      <div class="mc-name">Bol Picanha</div>
+      <div class="mc-row">
+        <div class="mc-ingredients">
+          <span>Picanha grillée</span>
+          <span>Riz · Haricots noirs</span>
+          <span>Farofa · Salade</span>
+        </div>
+        <div style="text-align:right;flex-shrink:0">
+          <div class="mc-price">18€</div>
+          <div class="mc-time">Dès 21h</div>
+        </div>
+      </div>
+    </div>
+    <div class="mc">
+      <div class="mc-tag">Le classique</div>
+      <div class="mc-name">Bol Frango</div>
+      <div class="mc-row">
+        <div class="mc-ingredients">
+          <span>Poulet mariné grillé</span>
+          <span>Riz · Haricots noirs</span>
+          <span>Farofa · Salade</span>
+        </div>
+        <div style="text-align:right;flex-shrink:0">
+          <div class="mc-price">12€</div>
+          <div class="mc-time">Dès 20h</div>
+        </div>
+      </div>
+    </div>
+    <div class="mc">
+      <div class="mc-tag">Le fondant</div>
+      <div class="mc-name">Bol Costela</div>
+      <div class="mc-row">
+        <div class="mc-ingredients">
+          <span>Bœuf effiloché</span>
+          <span>Riz · Haricots noirs</span>
+          <span>Farofa · Salade</span>
+        </div>
+        <div style="text-align:right;flex-shrink:0">
+          <div class="mc-price">12€</div>
+          <div class="mc-time">Dès 20h</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMANDE INTERACTIVE -->
+<section class="sec sec-bg" id="order-sec">
+  <div class="sec-label">Commandez maintenant</div>
+  <div class="sec-title"><em>Votre</em> commande</div>
+  <p class="sec-body">Ajoutez vos bols. On génère votre message WhatsApp automatiquement — vous n'avez plus qu'à envoyer.</p>
+  <div class="order-card">
+    <div class="order-item">
+      <div class="oi-info">
+        <h5>Bol Picanha 👑</h5>
+        <p>Picanha grillée · 18€ · dès 21h</p>
+      </div>
+      <div class="oi-right">
+        <button class="qty-btn" onclick="updateQty('picanha',-1)" aria-label="Retirer un Bol Picanha">−</button>
+        <span class="qty-val" id="qty-picanha">0</span>
+        <button class="qty-btn" onclick="updateQty('picanha',1)" aria-label="Ajouter un Bol Picanha">+</button>
+        <span class="oi-price" id="price-picanha">—</span>
+      </div>
+    </div>
+    <div class="order-item">
+      <div class="oi-info">
+        <h5>Bol Frango</h5>
+        <p>Poulet mariné · 12€ · dès 20h</p>
+      </div>
+      <div class="oi-right">
+        <button class="qty-btn" onclick="updateQty('frango',-1)" aria-label="Retirer un Bol Frango">−</button>
+        <span class="qty-val" id="qty-frango">0</span>
+        <button class="qty-btn" onclick="updateQty('frango',1)" aria-label="Ajouter un Bol Frango">+</button>
+        <span class="oi-price" id="price-frango">—</span>
+      </div>
+    </div>
+    <div class="order-item">
+      <div class="oi-info">
+        <h5>Bol Costela</h5>
+        <p>Bœuf effiloché · 12€ · dès 20h</p>
+      </div>
+      <div class="oi-right">
+        <button class="qty-btn" onclick="updateQty('costela',-1)" aria-label="Retirer un Bol Costela">−</button>
+        <span class="qty-val" id="qty-costela">0</span>
+        <button class="qty-btn" onclick="updateQty('costela',1)" aria-label="Ajouter un Bol Costela">+</button>
+        <span class="oi-price" id="price-costela">—</span>
+      </div>
+    </div>
+    <div class="order-total">
+      <div>
+        <div class="ot-label">Total commande</div>
+        <div class="ot-sub">Livraison incluse</div>
+      </div>
+      <div class="ot-val" id="total-price">0€</div>
+    </div>
+    <button class="btn-order" id="order-btn" disabled onclick="sendOrder()">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.857L.057 23.522a.5.5 0 0 0 .622.607l5.812-1.525A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.89 0-3.663-.523-5.176-1.432l-.369-.22-3.823 1.003 1.024-3.73-.241-.383A9.938 9.938 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      <span id="order-btn-text">Choisissez un bol</span>
+    </button>
+  </div>
+</section>
+
+<!-- TRUST SIGNALS -->
+<section class="sec">
+  <div class="sec-label">Pourquoi O'Z Food</div>
+  <div class="sec-title">La nuit,<br><em>on est là.</em></div>
+  <p class="sec-body">Pas une app. Pas une chaîne. Un service direct, humain, livré à votre porte quand les autres ont déjà fermé.</p>
+  <div class="trust-grid">
+    <div class="trust-card">
+      <div class="tc-num">20H</div>
+      <div class="tc-label">C'est là qu'on commence</div>
+    </div>
+    <div class="trust-card">
+      <div class="tc-num">100%</div>
+      <div class="tc-label">Produits halal certifiés</div>
+    </div>
+    <div class="trust-card">
+      <div class="tc-num">0</div>
+      <div class="tc-label">Intermédiaire entre cuisine et vous</div>
+    </div>
+    <div class="trust-card">
+      <div class="tc-num">3</div>
+      <div class="tc-label">Bols signature, vrais repas</div>
+    </div>
+  </div>
+</section>
+
+<!-- TÉMOIGNAGES -->
+<section class="sec sec-bg">
+  <div class="sec-label">Ils ont commandé</div>
+  <div class="sec-title"><em>Ils parlent</em><br>mieux que nous.</div>
+  <div class="testi-cards">
+    <div class="tcard">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"23h, les autres applis affichaient fermé. O'Z Food m'a livré un bol Picanha chaud en 30 min. Je n'aurais pas cru que c'était possible."</p>
+      <div class="t-author">— Karim A., Orléans</div>
+    </div>
+    <div class="tcard">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"La farofa, les haricots noirs… c'est vraiment la cuisine brésilienne. Et le fait que ce soit halal, ça change tout pour moi."</p>
+      <div class="t-author">— Yasmine B., Fleury-les-Aubrais</div>
+    </div>
+    <div class="tcard">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"Pour 12€, tu manges comme un roi à minuit. Le Costela est fondant. Je commande trois fois par semaine maintenant."</p>
+      <div class="t-author">— Jérémy L., Saint-Jean-de-la-Ruelle</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec">
+  <div class="sec-label">Questions fréquentes</div>
+  <div class="sec-title">Les vraies<br><em>réponses.</em></div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Vous livrez vraiment toute la nuit ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Oui. On démarre à 20h (21h pour le Bol Picanha) et on roule jusqu'à ce qu'il n'y ait plus de commandes. Minuit, 1h du matin — si vous commandez, on livre.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Où livrez-vous exactement ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">On se déplace pour vous, où que vous soyez. Envoyez-nous un message WhatsApp avec votre adresse avant de commander pour confirmer la zone de livraison.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Les produits sont vraiment halal ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">100%. Toutes nos viandes sont halal certifiées. Pas de compromis, pas d'exceptions. C'est une garantie non négociable chez O'Z Food.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        La nourriture arrive encore chaude ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">C'est notre promesse. On prépare à la commande et on livre rapidement. Si votre bol arrive froid, dites-le nous — on trouve une solution.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Comment passer commande ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">Utilisez la section "Votre commande" sur cette page — votre message WhatsApp sera généré automatiquement. Ou envoyez directement un message au 06 50 31 96 65.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">
+        Y a-t-il des frais de livraison ?
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-a">La livraison est incluse dans le prix affiché. Ce que vous voyez, c'est ce que vous payez. Pas de surprise à la fin.</div>
+    </div>
+  </div>
+</section>
+
+<!-- RÉSEAUX SOCIAUX -->
+<section class="sec sec-bg">
+  <div class="sec-label">Suivez-nous</div>
+  <div class="sec-title"><em>Restez</em><br>connectés.</div>
+  <p class="sec-body">Nouveautés du soir, disponibilités, offres spéciales — tout passe par nos réseaux. Suivez @ozfood45 pour ne rien manquer.</p>
+  <div class="social-btns">
+    <a href="https://instagram.com/ozfood45" class="soc-btn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      @ozfood45
+    </a>
+    <a href="https://snapchat.com/add/ozfood45" class="soc-btn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.166.006C9.979-.025 5.842.693 3.892 4.914c-.648 1.396-.493 3.791-.493 5.063 0 0-.643.159-1.418.159-.791 0-1.449.756-.449 1.574.398.325 1.143.622 2.268.808.168.027.359.056.547.085.098.015.191.03.273.044.126.02.24.043.332.063.117.025.201.049.224.068.067.056.12.24.197.502.129.441.285.978.555 1.493.189.361.451.598.769.698.358.113.832.149 1.491.109.321-.02.616-.055.874-.082.35-.037.618-.054.82.013.172.057.348.193.593.388.422.333.998.79 1.865 1.277 1.068.601 2.188.906 3.33.906 1.143 0 2.263-.305 3.33-.906.867-.487 1.443-.944 1.865-1.277.245-.194.421-.331.593-.388.202-.067.47-.05.82.013.258.027.553.062.874.082.659.04 1.133.004 1.491-.109.318-.1.58-.337.769-.698.27-.515.426-1.052.555-1.493.077-.262.13-.446.197-.502.023-.019.107-.043.224-.068.092-.02.206-.043.332-.063.082-.014.175-.029.273-.044.188-.029.379-.058.547-.085 1.125-.186 1.87-.483 2.268-.808 1-.818.342-1.574-.449-1.574-.775 0-1.418-.159-1.418-.159 0-1.272.155-3.667-.493-5.063C18.117.699 14.134-.024 12.166.006z"/></svg>
+      @ozfood45
+    </a>
+    <a href="https://wa.me/33650319665" class="soc-btn wa-full">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.534 5.857L.057 23.522a.5.5 0 0 0 .622.607l5.812-1.525A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.89 0-3.663-.523-5.176-1.432l-.369-.22-3.823 1.003 1.024-3.73-.241-.383A9.938 9.938 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      WhatsApp — 06 50 31 96 65
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<footer class="footer-cta">
+  <h2>Envie de bien<br>manger ? <em>On livre.</em></h2>
+  <p>Ouvrez WhatsApp. Envoyez votre adresse. On arrive.</p>
+  <button class="btn-white" onclick="scrollToId('order-sec')">Composer ma commande</button>
+  <div class="footer-social">
+    <a href="https://instagram.com/ozfood45">Instagram</a>
+    <span class="footer-sep">·</span>
+    <a href="https://snapchat.com/add/ozfood45">Snapchat</a>
+    <span class="footer-sep">·</span>
+    <a href="https://wa.me/33650319665">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav" aria-label="Navigation principale">
+  <div class="bn-item active" onclick="scrollToId('hero-top')" role="button" tabindex="0" aria-label="Accueil">
+    <span class="bn-icon">🏠</span>
+    Accueil
+  </div>
+  <div class="bn-item" onclick="scrollToId('menu-sec')" role="button" tabindex="0" aria-label="Menu">
+    <span class="bn-icon">🍲</span>
+    Menu
+  </div>
+  <div class="bn-item" onclick="scrollToId('order-sec')" role="button" tabindex="0" aria-label="Commander">
+    <span class="bn-icon">🛒</span>
+    Commander
+  </div>
+  <div class="bn-item" onclick="window.location.href='https://instagram.com/ozfood45'" role="button" tabindex="0" aria-label="Suivre sur Instagram">
+    <span class="bn-icon">📸</span>
+    Suivre
+  </div>
+</nav>
+
+<script>
+const ITEMS={
+  picanha:{price:18,label:'Bol Picanha'},
+  frango:{price:12,label:'Bol Frango'},
+  costela:{price:12,label:'Bol Costela'}
+};
+const qty={picanha:0,frango:0,costela:0};
+
+function updateQty(id,delta){
+  qty[id]=Math.max(0,qty[id]+delta);
+  render();
+}
+
+function render(){
+  let total=0;
+  Object.keys(qty).forEach(k=>{
+    const q=qty[k],t=q*ITEMS[k].price;
+    document.getElementById('qty-'+k).textContent=q;
+    document.getElementById('price-'+k).textContent=t>0?t+'€':'—';
+    total+=t;
+  });
+  document.getElementById('total-price').textContent=total+'€';
+  const btn=document.getElementById('order-btn');
+  const btxt=document.getElementById('order-btn-text');
+  if(total>0){
+    btn.disabled=false;
+    btxt.textContent='Envoyer ma commande ('+total+'€)';
+  } else {
+    btn.disabled=true;
+    btxt.textContent='Choisissez un bol';
+  }
+}
+
+function sendOrder(){
+  const lines=[];
+  Object.keys(qty).forEach(k=>{
+    if(qty[k]>0) lines.push(qty[k]+' x '+ITEMS[k].label+' ('+ITEMS[k].price+'€)');
+  });
+  const total=Object.keys(qty).reduce((s,k)=>s+qty[k]*ITEMS[k].price,0);
+  const msg='Bonjour O\'Z Food ! 🇧🇷\n\nJe souhaite commander :\n'
+    +lines.join('\n')
+    +'\n\n💰 Total : '+total+'€'
+    +'\n📍 Mon adresse : ';
+  window.location.href='https://wa.me/33650319665?text='+encodeURIComponent(msg);
+}
+
+function toggleFaq(el){
+  const a=el.nextElementSibling;
+  const icon=el.querySelector('.faq-icon');
+  const open=a.classList.contains('show');
+  document.querySelectorAll('.faq-a').forEach(x=>x.classList.remove('show'));
+  document.querySelectorAll('.faq-icon').forEach(x=>x.classList.remove('open'));
+  if(!open){a.classList.add('show');icon.classList.add('open');}
+}
+
+function scrollToId(id){
+  const el=document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script>
+</body>
+</html>
